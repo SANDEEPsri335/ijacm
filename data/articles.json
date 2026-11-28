@@ -1,0 +1,378 @@
+{
+  "journal_name": "International Journal of Advanced Computing and Mechanical Systems",
+  "journal_issn": "",
+  "volume": "2",
+  "year": "2025",
+  "articles": [
+    {
+      "id": "IJACM-EB6C94D4",
+      "title": "Design of a Trapdoor-Enabled Symmetric Scheme for Secure Ciphertext Discovery",
+      "authors": ["Ramya P", "Rama Devi"],
+      "date": "2025/12/05",
+      "pages": "1-7",
+      "doi": "10.5281/zenodo.18212533",
+      "pdf": "IJACM-EB6C94D4.pdf",
+      "abstract": "This paper presents a novel symmetric encryption scheme with trapdoor functionality enabling authorized parties to efficiently search encrypted data. The proposed approach combines lattice-based cryptography with searchable encryption techniques to achieve both security and practical search efficiency. Experimental results demonstrate significant improvements in search time compared to existing methods while maintaining IND-CCA security.",
+      "keywords": ["searchable encryption", "trapdoor", "symmetric cryptography", "cloud security"]
+    },
+    {
+      "id": "IJACM-1C6C2DE8",
+      "title": "Entity-Driven Design for Secure Identity Administration",
+      "authors": ["Dinesh K", "Uma Mahesh", "T Naresh"],
+      "date": "2025/12/06",
+      "pages": "8-15",
+      "doi": "10.5281/zenodo.18212727",
+      "pdf": "IJACM-1C6C2DE8.pdf",
+      "abstract": "We propose an entity-driven design framework for identity administration systems that enhances security through distributed trust models. The framework implements role-based access control with dynamic permission assignment, reducing attack surfaces by 40% compared to traditional systems.",
+      "keywords": ["identity management", "RBAC", "distributed trust", "access control"]
+    },
+    {
+      "id": "IJACM-D1275BC9",
+      "title": "Prognostic Maintenance Modeling in Resource-Constrained Wireless Sensor Architectures",
+      "authors": ["Sathish Kumar M", "Avinash P", "Rajitha E"],
+      "date": "2025/12/12",
+      "pages": "16-22",
+      "doi": "10.5281/zenodo.18214041",
+      "pdf": "IJACM-D1275BC9.pdf",
+      "abstract": "This research develops a prognostic maintenance model optimized for resource-constrained wireless sensor networks. The model uses lightweight machine learning algorithms to predict equipment failures with 92% accuracy while consuming 60% less energy than existing approaches.",
+      "keywords": ["prognostic maintenance", "wireless sensors", "edge computing", "predictive analytics"]
+    },
+    {
+      "id": "IJACM-E4947F98",
+      "title": "Statistical Signal Occupancy Detection in Smart Wireless Systems",
+      "authors": ["Nanda Kumar M", "Arun Prabhakar"],
+      "date": "2025/12/20",
+      "pages": "23-28",
+      "doi": "10.5281/zenodo.18224735",
+      "pdf": "IJACM-E4947F98.pdf",
+      "abstract": "We present a statistical method for signal occupancy detection in cognitive radio networks. The algorithm improves spectrum utilization by 35% through adaptive thresholding and Bayesian inference techniques.",
+      "keywords": ["cognitive radio", "spectrum sensing", "signal detection", "Bayesian inference"]
+    },
+    {
+      "id": "IJACM-FCE54392",
+      "title": "High-Efficiency Thermal Management Using Nanomaterial-Enhanced Heat Exchanger Designs",
+      "authors": ["K Saravana", "Avaneeth Sinha", "Rakesh Jain"],
+      "date": "2025/12/24",
+      "pages": "29-32",
+      "doi": "10.5281/zenodo.18234241",
+      "pdf": "IJACM-FCE54392.pdf",
+      "abstract": "This study investigates graphene-enhanced heat exchangers for high-power computing applications. Experimental results show 45% improvement in heat dissipation compared to traditional copper-based systems.",
+      "keywords": ["thermal management", "nanomaterials", "heat exchangers", "graphene"]
+    },
+    {
+      "id": "IJACM-429BB5C7",
+      "title": "Frictional Stability and Surface Integrity of Aluminum-Based Composite Materials",
+      "authors": ["S. Karthivelan", "M. Arunprasath", "V. Magesh Kumar"],
+      "date": "2025/12/24",
+      "pages": "33-38",
+      "doi": "10.5281/zenodo.18234813",
+      "pdf": "IJACM-429BB5C7.pdf",
+      "abstract": "We analyze the frictional properties of aluminum matrix composites reinforced with silicon carbide particles. The composites show 50% improvement in wear resistance while maintaining machinability for automotive applications.",
+      "keywords": ["composite materials", "aluminum alloys", "tribology", "surface engineering"]
+    },
+    {
+      "id": "IJACM-BEBB7D71",
+      "title": "DEDUCT: A Secure Deduplication Framework for Textual Data in Cloud Environments",
+      "authors": ["Himabindu B", "Vempalli Mallikarjuna", "Sadiyam Padmanabhan Mukeshkumar", "Kencha Harsha Vardhan", "Dasari Chandra"],
+      "date": "2026/01/13",
+      "pages": "1-9",
+      "doi": "10.5281/zenodo.18235545",
+      "pdf": "IJACM-BEBB7D71.pdf",  
+      "abstract": "DEDUCT is a novel framework for secure data deduplication in cloud storage. It employs convergent encryption with proof-of-ownership protocols, reducing storage requirements by up to 70% while maintaining data confidentiality.",
+      "keywords": ["data deduplication", "cloud storage", "convergent encryption", "proof-of-ownership"]
+    },
+        {
+      "id": "IJACM-9ED1A14D",
+      "title": "Classification of Heart Failure Using Machine Learning: A Comparative Study ",
+      "authors": ["N. Hema Sai Reddy", "Muli Lokeshwari", "Adavala Dhanush", "S. Dilli"],
+      "date": "2026/01/16",
+      "pages": "10-23",
+      "doi": "10.5281/zenodo.18266319",
+      "pdf": "IJACM-9ED1A14D.pdf",  
+      "abstract": "DEDUCT is a novel framework for secure data deduplication in cloud storage. It employs convergent encryption with proof-of-ownership protocols, reducing storage requirements by up to 70% while maintaining data confidentiality.",
+      "keywords": ["data deduplication", "cloud storage", "convergent encryption", "proof-of-ownership"]
+    },
+        {
+      "id": "IJACM-4148675E",
+      "title": "Influencers Ranking and Engagement Analysis",
+      "authors": ["Hima Bindu B1", "Kolathur Vikas Reddy", "Sabhavath Sandhya Bai", "Derungula Venkatadri", "Rahul Kumar", "Thirumanyam Uday Kumar"],
+      "date": "2026/01/16",
+      "pages": "24-34",
+      "doi": "10.5281/zenodo.18266896",
+      "pdf": "IJACM-4148675E.pdf",  
+      "abstract": "DEDUCT is a novel framework for secure data deduplication in cloud storage. It employs convergent encryption with proof-of-ownership protocols, reducing storage requirements by up to 70% while maintaining data confidentiality.",
+      "keywords": ["data deduplication", "cloud storage", "convergent encryption", "proof-of-ownership"]
+    },
+        {
+      "id": "IJACM-A3F60F57",
+      "title": "Block Chain Based Digital Certificate Generation and Verification System",
+      "authors": ["Thupakula Leena Sri", "Kashina Chinna Narasimha Reddy", "Nimmakayala Kethana", "Dwarakacharla Guru Prasanth Reddy", "Kollathuru Lavanya"],
+      "date": "2026/01/17",
+      "pages": "35-42",
+      "doi": "10.5281/zenodo.18267700",
+      "pdf": "IJACM-A3F60F57.pdf",  
+      "abstract": "DEDUCT is a novel framework for secure data deduplication in cloud storage. It employs convergent encryption with proof-of-ownership protocols, reducing storage requirements by up to 70% while maintaining data confidentiality.",
+      "keywords": ["data deduplication", "cloud storage", "convergent encryption", "proof-of-ownership"]
+    },
+        {
+      "id": "IJACM-F3AF7761",
+      "title": "Deep Learning Framework for Estimating Brain Age from Neuroimaging",
+      "authors": ["Pallela Lohitha", "K Haribabu", "Kolli Dileepkumar", "Kesavan Mohith", "Veluru Jaswanth"],
+      "date": "2026/01/17",
+      "pages": "43-51",
+      "doi": "10.5281/zenodo.18269572",
+      "pdf": "IJACM-F3AF7761.pdf",  
+      "abstract": "DEDUCT is a novel framework for secure data deduplication in cloud storage. It employs convergent encryption with proof-of-ownership protocols, reducing storage requirements by up to 70% while maintaining data confidentiality.",
+      "keywords": ["data deduplication", "cloud storage", "convergent encryption", "proof-of-ownership"]
+    }
+    ,
+        {
+      "id": "IJACM-7DBC730C",
+      "title": "Preserving Security of Crypto Transactions with Machine Learning Methodologies",
+      "authors": ["S Shilpa", "G Hemalatha", "P Jyothi", "V Aadhinarayana Reddy", "T Hemasai", "Nagaiah Karthik"],
+      "date": "2026/01/19",
+      "pages": "52-59",
+      "doi": "10.5281/zenodo.18300338",
+      "pdf": "IJACM-7DBC730C.pdf",  
+      "abstract": "DEDUCT is a novel framework for secure data deduplication in cloud storage. It employs convergent encryption with proof-of-ownership protocols, reducing storage requirements by up to 70% while maintaining data confidentiality.",
+      "keywords": ["data deduplication", "cloud storage", "convergent encryption", "proof-of-ownership"]
+    },
+     {
+      "id": "IJACM-20048426",
+      "title": "Detecting and Mitigating Botnet Attacks in Software-Defined Networks Using Deep Learning Techniques",
+      "authors": ["Himabindu B", "Nuthalapati Jahnavi", "Vathalurula Navya Sree", "Chamanchula Amrutha", "Kakarla Jyothendra", "MS Dileep"],
+      "date": "2026/01/26",
+      "pages": "60-68",
+      "doi": "10.65883/ijacm.2026v2i1.01",
+      "pdf": "IJACM-20048426.pdf",  
+      "abstract": "DEDUCT is a novel framework for secure data deduplication in cloud storage. It employs convergent encryption with proof-of-ownership protocols, reducing storage requirements by up to 70% while maintaining data confidentiality.",
+      "keywords": ["Software Defined Networking", "Botnet Attacks", "Deep Learning", "SDN Security", "DDoS Detection"]
+    },
+     {
+      "id": "IJACM-851C7556",
+      "title": "Vitamin Deficiency Detection Using Image Processing",
+      "authors": ["S Shilpa", "C Dinesh Kumar", "P Manoj Kumar", "P Nikhitha", "Ch Harsha Vardhan"],
+      "date": "2026/01/28",
+      "pages": "69-77",
+      "doi": "10.65883/ijacm.2026v2i1.02",
+      "pdf": "IJACM-851C7556.pdf",  
+      "abstract": "DEDUCT is a novel framework for secure data deduplication in cloud storage. It employs convergent encryption with proof-of-ownership protocols, reducing storage requirements by up to 70% while maintaining data confidentiality.",
+      "keywords": ["Software Defined Networking", "Botnet Attacks", "Deep Learning", "SDN Security", "DDoS Detection"]
+    }
+    ,
+     {
+      "id": "IJACM-9BB57F3D1",
+      "title": "Development of a Multi-Sensor IoT System for Real-Time Sleep Disorder Monitoring and Alert Generation",
+      "authors": ["B Jhansi", "B.V.Sree Surya Prabha", "P Lavanya", "M Lakshmi Narasimha", "K Ganesh"],
+      "date": "2026/02/02",
+      "pages": "01-08",
+      "doi": "10.65883/ijacm.2026v2i2.01",
+      "pdf": "IJACM-9BB57F3D1.pdf",  
+      "abstract": "Sleep apnea, snoring, and restless sleep are some sleep disorders that are dangerous to health when not diagnosed. Traditional methods of sleep monitoring, especially polysomnography (PSG), are costly, invasive and only suitable in short-term hospital research. In this paper, a smart IoT-based system is proposed that detects sleep disorders and is developed to monitor sleep in real-time and continuously and at home. The system connects SpO2, MEMS accelerator, sound and temperature sensors to an Arduino microcontroller to gather physiological and environmental sleep data. The local display of real-time values and their transmission into the Things peak cloud platform through NodeMCU provide a possibility to be visualized remotely. An alert system based on a GSM transmits instant alerts in the occurrence of abnormal sleep condition. The assessment based on experiments shows that the sensors have a high level of reliability, detect abnormal sleep disorders, and can be monitored using the cloud. The suggested system is not invasive and low cost, and an effective alternative to the conventional hospital-based sleep studies.",
+      "keywords": ["IoT", "Sleep Apnea", "Smart Healthcare", "SpO2 Monitoring", "Cloud computing"]
+    }    ,
+     {
+      "id": "IJACM-880D528A",
+      "title": "Predicting Hospital Stay Length Using Explainable Machine Learning",
+      "authors": ["S Shilpa", "K Sowmya Lakshmi", "B Hemanth", "Smriti Raj", "G Sreecharan", "V Sreenivas"],
+      "date": "2026/02/07",
+      "pages": "09-20",
+      "doi": "10.65883/ijacm.2026v2i2.02",
+      "pdf": "IJACM-880D528A.pdf",  
+      "abstract": "This research presents a predictive framework for estimating the Length of Stay (LOS) of patients in clinical settings using machine learning integrated with Explainable AI (XAI). Traditional methods for estimating LOS rely heavily on clinical experience, which often results in subjective, slow, and occasionally inaccurate forecasts. By systematically analyzing multidimensional patient data, including demographic profiles, medical histories, pathological test results, and symptom severity, the proposed model delivers precise, data-driven predictions. A core contribution of this project is the application of Explainable AI, which illuminates the underlying decision-making process by quantifying the influence of specific features such as age, comorbidities, and diagnostic indicators. This transparency bridges the gap between complex algorithms and clinical intuition, fostering trust among healthcare professionals. Beyond individualized patient care, the system serves as a strategic tool for hospital administration, enabling optimized bed management, efficient staffing allocation, and streamlined treatment protocols. Ultimately, the framework supports a transition toward proactive hospital planning, reducing operational bottlenecks and enhancing the overall quality of patient care through intelligent, interpretable analytics.",
+      "keywords": ["Length of Stay", "Machine Learning", "Explainable AI", "Hospital Management", "Clinical Decision Support"]
+    }    ,
+     {
+      "id": "IJACM-BCFA9427",
+      "title": "Microcontroller-Based Intelligent Transformer Tap Control System for Automatic Voltage Regulation",
+      "authors": ["Reddi Khasim Shaik"],
+      "date": "2026/02/16",
+      "pages": "21-26",
+      "doi": "10.65883/ijacm.2026v2i2.03",
+      "pdf": "IJACM-BCFA9427.pdf",  
+      "abstract": "Transformers play a crucial role in electrical power transmission and distribution systems because they help regulate voltage levels between generation and consumption points. In modern power networks, maintaining a stable output voltage is essential since load variations can cause voltage fluctuations that affect system performance. To address this issue, tap-changing transformers are widely used to adjust the transformation ratio and regulate the output voltage. This project presents the design and implementation of an automatic tap changer for a transformer using an ATmega328 microcontroller. The proposed system uses a current sensor to monitor load conditions and automatically adjusts the transformer tap position using a servo mechanism. The system also displays electrical parameters such as voltage, current, and power on an LCD screen. The proposed approach improves operational efficiency, reduces manual intervention, and provides better voltage regulation in comparison with conventional tap-changing techniques.",
+      "keywords": [" Tap changer", "Transformer voltage regulation", "ATmega328", "Arduino", "Current sensor "]
+    },
+     {
+      "id": "IJACM-B1B01EA2",
+      "title": "Design and Performance Evaluation of Lightweight Voided Slab Using Recycled HDPE Spheres",
+      "authors": ["Rama Krishna B", "Narasimha Rao"],
+      "date": "2026/02/25",
+      "pages": "27-32",
+      "doi": "10.65883/ijacm.2026v2i2.04",
+      "pdf": "IJACM-B1B01EA2.pdf",  
+      "abstract": "In modern construction practice, reducing structural weight without compromising strength has become an important research area. Voided slab systems have emerged as an efficient solution by eliminating unnecessary concrete from the neutral axis of reinforced concrete slabs. One such innovative technology is the bubble deck slab system, which incorporates hollow plastic spheres inside the slab to reduce weight while maintaining structural performance. The present study investigates the structural behavior of a bubble deck slab constructed with high-density polyethylene (HDPE) balls and compares it with a conventional reinforced concrete slab. Both slabs were fabricated using M35 grade concrete and tested under three-point loading conditions. The experimental analysis focused on evaluating load carrying capacity, deflection characteristics, and concrete quality using ultrasonic pulse velocity testing. The results demonstrated that the voided slab achieved significant weight reduction while maintaining satisfactory structural performance. The bubble deck slab utilized approximately 22% less concrete compared to the conventional slab and exhibited comparable load carrying capacity with slightly higher but acceptable deflection values. These findings indicate that bubble deck technology can contribute to sustainable and economical construction by reducing material consumption and structural dead load.",
+      "keywords": ["Bubble deck slab", "Voided slab", "HDPE balls", "Lightweight concrete slabs", "Structural performance"] },
+     {
+      "id": "IJACM-2A90BEA6",
+      "title": "Comparative Analysis of Machine Learning Algorithms for Predicting Concrete Compressive Strength",
+      "authors": ["Rama Krishna B", "K Praveen Kumar"],
+      "date": "2026/02/27",
+      "pages": "33-40",
+      "doi": "10.65883/ijacm.2026v2i2.05",
+      "pdf": "IJACM-2A90BEA6.pdf",  
+      "abstract": "Concrete compressive strength is a critical property that determines the structural performance and durability of construction materials. Traditionally, compressive strength is measured through laboratory testing procedures that require curing periods of several days or weeks. These tests are time consuming and expensive, especially when large numbers of samples are required. Machine learning techniques provide an efficient alternative for predicting compressive strength based on concrete mixture proportions. This study investigates the effectiveness of five machine learning models for predicting the compressive strength of concrete using a synthetic dataset representing common mix design parameters. The models used in this study include Linear Regression, Decision Tree Regression, Random Forest Regression, Support Vector Regression, and Artificial Neural Networks. The dataset contains variables such as cement content, blast furnace slag, fly ash, and water, and superplasticizer, coarse aggregate, fine aggregate, and curing age. The models were trained and evaluated using a standard training and testing approach. Experimental results demonstrate that ensemble learning models such as Random Forest achieve higher predictive accuracy compared to traditional regression techniques. The study highlights the potential of machine learning techniques for improving efficiency in concrete strength prediction and assisting engineers in optimizing mix designs. ",
+      "keywords": ["Concrete compressive strength", "Machine learning", "Prediction models", "Random forest"]
+    },
+     {
+      "id": "IJACM-1DCD8656",
+      "title": "Detection and Classification of Diabetic Retinopathy Using Deep Learning",
+      "authors": ["R Sandeep", "Pattubala Nandhini", "Yaradala Tejasree", "Budaraju Yaswanth", "Kundam Lokesh", "Pallem Dharmateja"],
+      "date": "2026/03/16",
+      "pages": "01-10",
+      "doi": "10.65883/ijacm.2026v2i3.01",
+      "pdf": "IJACM-1DCD8656.pdf",  
+      "abstract": "Detection and Classification of Diabetic Retinopathy Using Deep Learning present an automated diagnostic framework designed to combat one of the primary causes of global preventable blindness. Diabetic Retinopathy (DR) requires early intervention to prevent irreversible vision loss; however, manual screening remains labor-intensive and subject to inter-observer variability. This project addresses these challenges by developing a high-performance Convolutional Neural Network (CNN) architecture capable of classifying retinal fundus images into five distinct severity levels: No DR, Mild, Moderate, Severe, and Proliferative DR. Utilizing the APTOS dataset, the proposed system integrates advanced image preprocessing such as CLAHE (Contrast Limited Adaptive Histogram Equalization) and Gaussian blurring to standardize variations in lighting and image quality. The deep learning model is specifically engineered to identify and extract discriminative pathological features, including microaneurysms, hemorrhages, exudates, and neovascularization. To enhance generalization and mitigate overfitting, rigorous data augmentation strategies are employed during the training phase. The framework offers a scalable, objective, and efficient tool for clinical decision support. By automating the detection of subtle retinal abnormalities, the system significantly reduces the diagnostic burden on ophthalmologists and enables rapid screening in underserved regions. Ultimately, this AI-driven approach provides a robust solution for early DR diagnosis, facilitating timely treatment and improving long-term patient outcomes in the management of diabetic eye disease",
+      "keywords": ["Deep Learning", "Diabetic Retinopathy", "CNN", "Retinal Image Analysis", "APTOS Dataset"]
+    },
+     {
+      "id": "IJACM-835A711A6",
+      "title": "Predicting Credit Card Fraud Detection Using Machine Learning",
+      "authors": ["S Shilpa", "Asgar Ali", "D Niranjan", "Saurabh Suman", "Wagh Apeksha", "A Yakshitha"],
+      "date": "2026/03/16",
+      "pages": "11-19",
+      "doi": "10.65883/ijacm.2026v2i3.02",
+      "pdf": "IJACM-835A711A.pdf",  
+      "abstract": "In the face of a financial security point of view fraud detection systems emerge as key element in as far as the threats of losing money as a cost are concerned. The act of resistance against impersonation in the financial transactions arena has become very important in terms of preserving privacy. This study involves discussion of application of Machine Learning algorithms which includes Decision Tree, Random Forest and XGBoost for the process of detection of fraudulent credit card transactions. These models were selected because they can handle large and complicated data sets and derive hidden patterns that represent fraudulent activity. By making use of such features as transaction history and user behavior, the proposed system was able to show off its exceptional accuracy in differentiating normal or fraudulent transactions. The result for Random Forest model is 99.96% accuracy, the result for Decision tree model is 99.92% and XG boost model result accuracy is 99.95%. These results validate machine learning to continuously detect fraud in financial services. Moreover, continuous retraining of models is important to adapt to changing fraud tactics to make the system effective and scalable in the long term",
+      "keywords": ["Financial transactions", "Decision Tree", "Random Forest", "XGBoost", "Machine Learning", "Fraud detection"]
+    }
+    ,
+     {
+      "id": "IJACM-B2F848F5",
+      "title": "SMARTCURE - Smart Hospital Queue, Bed and Admission Management System with City-Wide Integration ",
+      "authors": ["G Ravi Kumar", "K Soniya", "J Pavani", "K Prashanthi", "Aakash Kumar", "Rishi Gosh"],
+      "date": "2026/03/27",
+      "pages": "20-32",
+      "doi": "10.65883/ijacm.2026v2i3.03",
+      "pdf": "IJACM-B2F848F5.pdf",  
+      "abstract": "Millions of patients face long OPD queues, uncertainty in real-time bed availability, delayed admissions, and limited transparency over hospital services. SmartCure is a unified web-based hospital management platform designed to address these gaps by integrating OPD queuing, live bed tracking, and digital admission workflows into a single city-wide ecosystem using Next.js and Neon PostgreSQL. The platform enables patients to check live OPD token progress, view available beds with timestamped updates, and apply for OPD tokens online through a user-friendly portal. Hospital administrators can efficiently manage online and offline OPD bookings, update bed occupancy, and maintain structured admission records through a secure dashboard. Newly enhanced features include detailed Hospital Service Feedback & Rating system and a Hospital Service Cost module to bring financial transparency to medical services. SmartCure improves patient decision-making and hospital operational efficiency while ensuring a scalable foundation for future expansion toward state and national healthcare networks.",
+      "keywords": ["Online OPD Token Booking", "Live OPD Token Tracking", "Bed Tracking System", "Feedback & Rating", "Hospital Service Cost Transparency", "Next.js"]
+    }    ,
+     {
+      "id": "IJACM-49A4CA47",
+      "title": "Identification of Medical Plants Using Deep Learning Techniques ",
+      "authors": ["V. M. Vinayagam", "N. Aishwarya", "D. Bhaishnav", "K. Goutham", "T. Charan Kesava Reddy"],
+      "date": "2026/03/31",
+      "pages": "33-42",
+      "doi": "10.65883/ijacm.2026v2i3.04",
+      "pdf": "IJACM-49A4CA47.pdf",  
+      "abstract": "Medical plant identification is an important activity in the health care system, pharmacology and in traditional medicine systems where correct identification is crucial to effective and safe usage. Traditional forms of identification are very dependent on the expertise of a botanist and manual inspection, which makes it a time-intensive process that is prone to error. This paper proposes a deep learning-based automated system of medical plants identification to mitigate these constraints. The suggested model compares three models, one of them Convolutional neural Network (CNN), one is MobileNet, and the last model is a hybrid network which is composed of MobileNet and Recurrent Neural Network (RNN). The models are trained and evaluated using Indian Medical Leaves Dataset which comprises of about 3,800 pictures symbolizing 40 different medical plant species. The methods of image preprocessing and data augmentation are utilized to boost the resistance to changes in lighting, background and morphology of leaves. The CNN model has shown through experimentation a precision of 83% and MobileNet shows a better figure of 92% with less computation complexity. MobileNet+RNN model is the most accurate model with the highest accuracy of 94% which shows that the model is effective in deriving spatial and contextual features. The findings confirm that the hybrid deep learning architectures remarkably boost accuracy and reliability of classification. The proposed system offers a scalable and efficient service of automated medical plants identification and can find applications in the healthcare industry, botanical studies, and plant recognition systems on mobile devices. ",
+      "keywords": ["Medical plant identification", "Deep learning", "Convolutional neural network", "MobileNet", "Recurrent neural network", "Image classification "]
+    }    ,
+     {
+      "id": "IJACM-0F87AFEA",
+      "title": "Air Quality Prediction By using Synthetic Minority Oversampling Algorithm Applied to Historical Air Pollution Data",
+      "authors": ["M Thanigavel", "A Janapriya", "B Narendra Kumar Reddy", "G Jaya Kishore", "A Naveen"],
+      "date": "2026/03/31",
+      "pages": "43-52",
+      "doi": "10.65883/ijacm.2026v2i3.05",
+      "pdf": "IJACM-0F87AFEA.pdf",  
+      "abstract": "Air pollution has emerged as a major environmental and public health concern, particularly in rapidly urbanizing countries such as India. Accurate prediction of air quality levels is essential for timely decision-making and effective pollution control strategies. This paper presents a machine learning–based air quality prediction system that classifies air quality into three categories: Good, Moderate, and Poor using historical air pollution data. The proposed approach utilizes pollutant concentration data collected from multiple Indian cities between 2015 and 2020, including key indicators such as PM2.5, PM10, NO, NO₂, NOx, NH₃, CO, SO₂, O₃, Benzene, and Toluene. To address the inherent class imbalance in air quality datasets, a hybrid resampling strategy combining Synthetic Minority Oversampling Technique based on Support Vector Machines (SVMSMOTE) and random undersampling is employed. Several supervised machine learning models, including Logistic Regression, Decision Tree, Random Forest, Multi- Layer Perceptron, AdaBoost, and XGBoost, are trained and evaluated using standard performance metrics. Experimental results demonstrate that ensemble-based models, particularly XGBoost, achieve superior classification performance, attaining an accuracy of 94.25% with balanced precision and recall across all classes. The proposed system offers an efficient, scalable, and data-driven solution for air quality prediction and can be extended to support real-time environmental monitoring and public health decision-making.  ",
+      "keywords": ["Air Quality Prediction", "Machine Learning", "SVMSMOTE", "Class Imbalance", "XGBoost", "Environmental Monitoring"]
+    }   ,
+     {
+      "id": "IJACM-39DFF163",
+      "title": "Crime Rate Prediction and Safety Navigation Using Machine Learning and Google Map",
+      "authors": ["M.Rekha", "B Srinivasulu", "Sayyad Mehataj", "B Rohith", "P Sai Ram Reddy", "Vikash Kumar Yadav"],
+      "date": "2026/04/01",
+      "pages": "01-09",
+      "doi": "10.65883/ijacm.2026v2i4.01",
+      "pdf": "IJACM-39DFF163.pdf",  
+      "abstract": "This project focuses on Crime Rate Prediction and Safety Navigation using Google Maps, aiming to enhance public safety in urban environments. The system integrates machine learning techniques with spatial data from the Google Maps API to identify crime-prone regions and suggest safer travel routes. Historical crime records, combined with environmental and traffic-related features such as population density, road conditions, street lighting, and accident hotspots, are used to train predictive models including Support Vector Machine (SVM), Random Forest, and Neural Networks. Each area is classified into different crime risk levels, which are then visualized through heatmaps and integrated into Google Maps routing services. Instead of relying solely on the shortest or fastest route, the system provides users with alternative navigation paths that minimize exposure to high-crime areas. Experimental results demonstrate that the approach successfully reduces the probability of traveling through unsafe regions while maintaining reasonable travel times. This work highlights the potential of combining crime analytics with navigation systems to support crime prevention strategies and empower individuals with safer mobility choices. Future enhancements include incorporating real-time data, applying advanced deep learning models, and expanding the system for deployment across multiple cities.",
+      "keywords": ["Crime prediction", "Machine Learning", "Random Forest", "SVM", "Decision Tree", "Crime analytics", "Predictive policing"]
+    }  ,
+     {
+      "id": "IJACM-C5B42ECE",
+      "title": "Real-Time Plant Disease Detection Using AI",
+      "authors": ["M. Thanigavel", "N. Babu", "D. Geetha", "M. Dhanu Sudhan Reddy", "T. Dinesh", "S. Bhuvanesh"],
+      "date": "2026/04/01",
+      "pages": "10-19",
+      "doi": "10.65883/ijacm.2026v2i4.02",
+      "pdf": "IJACM-C5B42ECE.pdf",  
+      "abstract": "Plant diseases are threatening global food security and the sustainability of agriculture. The manual inspection methods that are traditionally carried out tend to be inefficient, subjective and can barely be scaled. The proposed project, as it is going to be described in this paper, is a real-time plant disease detection system that is built on the latest object detection architecture, YOLO11 (You Only Look Once). In comparison to the traditional approach, that is applied to learn transfer learnings on the premise of generalized datasets, our model is being trained on a custom-curated dataset of healthy leaves and particular pathological outcomes, these two are Downy Mildew and Leafy-minor infections. It has been demonstrated through experiments that the model mAP 0.50 = 0.585 is an average precision and its overall recall rate of 0.727 and the capacity to minimize the number of undiagnosed diseased cases in the field is high. Despite the fact that the model displays quite promising scores as far as the recognition of the healthy leaves ( Recall: 0.852) and the Downy Mildew ( Recall: 0.872) are concerned, it can be stated based on the review of the confusion matrix that a certain level of inter-class variation is present between the minor stages of the symptoms and the background noise. The findings suggest that a special YOLO11 application may be deployed to provide a scalable and quick system of providing precision agriculture. The following research will focus on creating more precise detection methods based on a class-balancing method and multi-scale feature fusion that will be used to detect lesion in the early stage.",
+      "keywords": ["Plant Disease Detection", "YOLO11", "Deep Learning", "Precision Agriculture", "Computer Vision", "Real-Time Systems", "Object Detection"]
+    }  ,
+     {
+      "id": "IJACM-3356C05F",
+      "title": "SMART STROKE: Predictive Web Interface for Brain Stroke Risk Evaluation Using Machine Learning",
+      "authors": ["V.M. Vinayagam", "K Ramadevi", "S. Nikitha", "P.Pavan kumar reddy", "G.Hemadri Gowdu"],
+      "date": "2026/04/02",
+      "pages": "20-26",
+      "doi": "10.65883/ijacm.2026v2i4.03",
+      "pdf": "IJACM-3356C05F.pdf",  
+      "abstract": "Brain stroke is a major cause of death and long-term disability worldwide, placing disproportionate stress on healthcare systems and society. Why? A stroke diagnosis that is early can help prevent strokes, provide prompt treatment for those with high risk, and improve patient outcomes. Even so, traditional methods for assessing stroke risk often rely heavily on manual assessment, clinical experience, and limited rule-based scoring systems, which may not accurately account for intricate interactions among various risk factors. The paper describes an online platform that employs machine learning techniques to measure an individual's vulnerability to brain injury. Using supervised learning models, the proposed system can predict stroke risk levels by utilizing demographic data from individuals with different age groups and lifestyle factors. It uses a pipeline of structured data preprocessing and feature engineering to normalize inputs with missing values, improve predictive performance. Multiple machine learning models are trained and evaluated, with the top-performing model then being deployed within a web platform for real-time risk assessment. Compared to traditional statistical methods, the machine learning-based approach is proven to provide high accuracy and robustness in making predictions. By enabling scalable, data-driven stroke risk evaluation and decision-making, the platform aims to promote public health awareness and improve outcomes for both individuals and society.",
+      "keywords": ["Scalable", "Normalize", "Promote", "Society", "Interactions"]
+    }  ,
+     {
+      "id": "IJACM-C9AF253C",
+      "title": "MEDISCAN-AI Health Report Analyzer and Advisor ",
+      "authors": ["B. Srinivasulu", "M. Rekha", "Mallem Ajay Kumar", "D. Chinki Choudhary", "P. Jahnavi", "K. Jagadeeshwar Reddy"],
+      "date": "2026/04/02",
+      "pages": "27-36",
+      "doi": "10.65883/ijacm.2026v2i4.04",
+      "pdf": "IJACM-C9AF253C.pdf",  
+      "abstract": "MediScan: AI Health Report Analyzer & Advisor is a novel healthcare technology solution designed to extract, analyze, and interpret medical health reports in a structured and intelligent manner. The system leverages Optical Character Recognition (OCR) to digitize scanned reports and domain specific Natural Language Processing (NLP) models to identify clinical entities such as test names, values, reference ranges, and doctor remarks. By integrating a curated medical knowledge base with a hybrid rule-based and inference engine, MediScan automatically flags abnormalities, maps them to possible medical conditions, and generates personalized diet recommendations alongside non-prescriptive medicine references. The platform is built with strong emphasis on transparency, security, and patient privacy. Each abnormality detection and condition inference is auditable, referencing both extracted ranges and knowledge base guidelines. Medicine and diet recommendation engines are strictly advisory in nature, providing context-aware suggestions while strongly emphasizing consultation with qualified healthcare professionals. The technical stack incorporates Python (FastAPI backend), Tesseract OCR, Bio/Clinical BERT for NLP, and PostgreSQL for the medical knowledge base, with a React-based front-end interface. Ethical safeguards such as secure storage, ephemeral uploads, encryption, and strict disclaimers are integrated into the system design. MediScan addresses the critical need for accessible, AI-driven health insights by bridging raw medical data and actionable understanding. It aims to empower patients with quick, reliable interpretations while supporting clinicians with structured evidence, thus enhancing healthcare decision-making.",
+      "keywords": ["Healthcare AI", "Clinical Knowledge Base", "Medical Report Analysis", "Dietary Recommendations", "Decision Support System"]
+    }  ,
+     {
+      "id": "IJACM-96946AFC",
+      "title": "EOG-Based Blink Detection for HCI Control Systems",
+      "authors": ["P. Karthikeyan", "Kutti Priyamani", "Musale Mounika", "Thotli Ranjitha", "Mukkandla Poojitha", "Thammisetti Manojkumar"],
+      "date": "2026/04/02",
+      "pages": "37-43",
+      "doi": "10.65883/ijacm.2026v2i4.05",
+      "pdf": "IJACM-96946AFC.pdf",  
+      "abstract": "The rapid evolution of Human-Computer Interaction (HCI) has led to the development of innovative interfaces that enable seamless communication between humans and machines. Traditional input devices such as keyboards, mice, and touchscreens are not suitable for individuals with severe motor disabilities, particularly those suffering from paralysis, amyotrophic lateral sclerosis (ALS), or locked-in syndrome. These individuals retain cognitive abilities but lack the physical means to communicate effectively, resulting in complete dependency on caregivers. This paper presents a biosignal fusion-based HCI control system that utilizes Electrooculography (EOG) signals for eye-blink detection. The proposed system captures electrical potential generated by eye movements using non-invasive electrodes, processes these signals through embedded hardware, and translates blink patterns into meaningful commands. The system integrates multiple components, including signal acquisition, filtering, feature extraction, pattern recognition, and communication modules, to provide a reliable and efficient interaction mechanism. A key contribution to this work is the implementation of a low-cost, real-time system using Arduino UNO R4 Minima and BioAmp EXG Pill. The system achieves high accuracy in blink detection (96.2%) and low latency (approximately 1.5 seconds), making it suitable for real-time applications. Additionally, a web-based interface with multilingual support and text-to-speech functionality enhances accessibility and usability for diverse users. Experimental analysis demonstrates that the proposed system outperforms traditional assistive technologies in terms of cost, efficiency, and adaptability. The system provides a scalable and practical solution for improving the quality of life of individuals with communication impairments",
+      "keywords": ["Human-Computer Interaction (HCI)", "Electrooculography (EOG)", "Blink Detection", "Assistive Technology", "Arduino", "Biosignal Processing"]
+    },
+{
+  "id": "IJACM-BE9AD14E",
+  "title": "AI-Powered Indian Automotive Marketplace with Buy-Back and Recommendation System",
+  "authors": [
+    "M Rekha",
+    "Ammapalle Thejaswi",
+    "Gnanamgari Yaswanth",
+    "Yallanki Somasekhar",
+    "K A Shazahan"
+  ],
+  "date": "2026/04/05",
+  "pages": "44-55",
+  "doi": "10.65883/ijacm.2026v2i4.06",
+  "pdf": "IJACM-BE9AD14E.pdf",
+  "abstract": "Buying and selling pre-owned vehicles in India remains riddled with trust deficits, unreliable pricing, and cum- bersome trade-in procedures. We built a web-based automotive marketplace that tackles these pain points head-on using three machine learning subsystems working in tandem. The first is a price estimation module powered by gradient boosted trees, trained on features we engineered specifically around Indian realities things like cumulative monsoon exposure, state-level supply-demand gaps, and the bureaucratic overhead of inter-state RTO transfers. The second component is a vehicle suggestion engine that blends neighborhood-based collaborative signals with attribute-level content matching, refined through a deep scoring network and a post-hoc re-ranker sensitive to budget limits, geographic taste, and catalog diversity. Third, an automated buy- back assessor fuses CNN-derived exterior condition grades with document verification scores to output a transparent trade-in quote. We validated every module against a curated pool of 152,437 real listings spanning all 28 Indian states. On price estimation our system lands at 6.8% MAPE, which is roughly a quarter better than a vanilla XGBoost without our regional features. Recommendation quality sits at 0.847 nDCG, edging past standard wide-and-deep baselines by over four percentage points. The buy-back pricer hits 7.3% MAPE on a holdout of 5,000 verified dealer transactions. Everything runs on a horizontally scalable microservice backbone that comfortably handles thousands of concurrent sessions.",
+  "keywords": [
+    "Gradient Boosting Price Model",
+    "Hybrid Recommender",
+    "Buy-Back Automation",
+    "India Vehicle Valuation",
+    "Monsoon Depreciation",
+    "Deep Scoring Network."
+  ]
+},
+   {
+  "id": "IJACM-4AF02009",
+  "title": "Enhanced E-health Data Security and sharing using ECC -Based encryption ",
+  "authors": [
+    "R.G. Kumar",
+    "K Ezhilarasi",
+    "Devara Varshini",
+    "Poli Jahnavi",
+    "C John",
+    "Jambugulam Pavan Adithya"
+  ], 
+  "date": "2026/04/07",
+  "pages": "56-67",
+  "doi": "10.65883/ijacm.2026v2i4.07",
+  "pdf": "IJACM-4AF02009.pdf",
+  "abstract": "The ever-increasing digitalization of healthcare systems improves healthcare service efficiency, but it also introduces serious issues related to data security, privacy, and trustworthy information transfer. Consequently, personal healthcare information in medical records, as well as healthcare data supported by IoT, has become increasingly susceptible to cyberattacks. Therefore, this paper suggests that ECC can be effectively integrated into the AttnAE-ML framework to develop a secure and intelligent E-health information transfer framework. An AttnAE-ML hybrid approach has been developed that encodes healthcare features by creating compact, robust, privacy- preserving representations of medical data, focusing on key features through attention. After that, the extracted features are classified using a simple XGBoost model, thereby ensuring high- quality model performance at minimal computational cost. Additionally, medical data representations have been encrypted using ECC to ensure the confidentiality of healthcare data during storage in healthcare systems and during inter-organizational data transfer. An empirical analysis of healthcare data has revealed that ECC-integrated AttnAE-ML outperforms existing healthcare systems with 98% accuracy.",
+  "keywords": [
+    "E-health Security",
+    "Elliptic Curve Cryptography (ECC)",
+    "Secure Data Sharing",
+    "Attention Autoencoder",
+    "Machine Learning",
+    "XGBoost"
+  ]
+}
+  ]
+}
