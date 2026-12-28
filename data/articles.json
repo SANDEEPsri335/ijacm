@@ -373,6 +373,30 @@
     "Machine Learning",
     "XGBoost"
   ]
+},
+       {
+  "id": "IJACM-3BBB8D4B",
+  "title": "ChilliNexis: An Integrated Deep Learning System for Chilli Plant Disease Detection and Agricultural Decision Support",
+  "authors": [
+    "G Ravi Kumar",
+    "P Varshitha",
+    "Arsad Arzoo",
+    "Cherukuru Siva Manikanta",
+    "Ranjani Kumari",
+    "Mandyam Venkat Durga Prasad"
+  ], 
+  "date": "2026/12/28",
+  "pages": "01-09",
+  "doi": "10.65883/ijacm.2026v2i5.01",
+  "pdf": "IJACM-3BBB8D4B.pdf",
+  "abstract": "Chilli crops are affected by several diseases and plant health conditions that reduce growth, productivity and quality, yet many farmers lack timely access to agricultural specialists. This paper presents ChilliNexis, a web-based agricultural decision-support system that identifies chilli leaf diseases from images using transfer learning with the MobileNetV2 architecture. The system classifies leaf images into five categories: Whitefly, Yellowish, Anthracnose, Leaf Curl Virus and Healthy. For each prediction, it reports the confidence score, severity level, symptoms, possible causes, organic treatment recommendations and preventive measures. Beyond classification, ChilliNexis integrates plant health prognosis, chilli market information with price prediction, SMS notifications through Fast2SMS, a Gemini-based agricultural assistant, user authentication, MongoDB data management and an analytics dashboard, all served through a Flask application deployed on Render. The model was trained on the Preprocessed Chilli Disease Dataset using 3,509 training images and 84 validation images, and evaluated on a held-out test set of 74 images. It achieved 91.89% accuracy (68 of 74 correct), a weighted F1-score of 92.08% and a macro F1-score of 89.73%. The test set is small and class-imbalanced, so these results should be read as preliminary and not as evidence of field performance",
+  "keywords": [
+    "Chilli Disease Detection",
+    "MobileNetV2",
+    "Transfer Learning",
+    "Convolutional Neural Network",
+    "Agricultural Decision Support"
+  ]
 }
   ]
 }
