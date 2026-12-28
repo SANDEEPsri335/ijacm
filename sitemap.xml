@@ -280,6 +280,11 @@
     <loc>https://ijacm.com/articles/IJACM-F3AF7761.html</loc>
     <lastmod>2026-01-13</lastmod>
   </url>
+  
+  <url>
+    <loc>https://ijacm.com/articles/IJACM-3BBB8D4B.html</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
 
   <!-- =========================
        ARTICLE PDF FILES
@@ -417,6 +422,11 @@
   <url>
     <loc>https://ijacm.com/paper/IJACM-FCE54392.pdf</loc>
     <lastmod>2025-12-24</lastmod>
+  </url>
+
+ <url>
+    <loc>https://ijacm.com/paper/IJACM-3BBB8D4B.pdf</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
 
 </urlset>
